@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Yield | Xylos Galactic Exchange</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="text-white min-h-screen flex flex-col">
+
+    <!-- Navigation Header -->
+    <header class="header-bg shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold text-teal-400">Xylos Galactic Exchange</h1>
+            <nav class="space-x-4 md:space-x-8 text-lg font-semibold">
+                <a href="index.html" class="text-gray-400 hover:text-teal-300">Starport</a>
+                <a href="market.html" class="text-teal-300 hover:text-white border-b-2 border-teal-300">The Yield</a>
+                <a href="pricing.html" class="text-gray-400 hover:text-teal-300">The Exchange</a>
+                <a href="about.html" class="text-gray-400 hover:text-teal-300">The Growers</a>
+                <a href="contact.html" class="text-gray-400 hover:text-teal-300">Comms</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content - Product Grid -->
+    <main class="flex-grow p-4 md:p-8">
+        <div class="container mx-auto">
+            <h2 class="text-5xl font-black text-indigo-400 mb-8 text-center">THE CURRENT YIELD</h2>
+            <p class="text-center text-lg text-gray-400 max-w-3xl mx-auto mb-10">A selection of the finest (and strangest) harvests from the far corners of the cosmos. Click 'Inspect' to access the Taste Test Protocol.</p>
+            
+            <!-- Product Grid Container (Populated by JavaScript) -->
+            <div id="market-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Product Cards will be injected here by app.js -->
+            </div>
+        </div>
+    </main>
+    
+    <!-- Product Detail Modal Container (Hidden until an item is inspected) -->
+    <div id="product-detail-view" class="hidden">
+        <!-- Detail view content will be injected here by app.js -->
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-900/50 p-4 text-center text-sm text-gray-500 border-t border-gray-700">
+        &copy; 3400 ATC Xylos Galactic Exchange - All rights reserved across known space.
+    </footer>
+
+    <!-- Scripts (Data and Logic) -->
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
