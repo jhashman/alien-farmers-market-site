@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interstellar Comms | Xylos Galactic Exchange</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="text-white min-h-screen flex flex-col">
+
+    <!-- Navigation Header -->
+    <header class="header-bg shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold text-teal-400">Xylos Galactic Exchange</h1>
+            <nav class="space-x-4 md:space-x-8 text-lg font-semibold">
+                <a href="index.html" class="text-gray-400 hover:text-teal-300">Starport</a>
+                <a href="market.html" class="text-gray-400 hover:text-teal-300">The Yield</a>
+                <a href="pricing.html" class="text-gray-400 hover:text-teal-300">The Exchange</a>
+                <a href="about.html" class="text-gray-400 hover:text-teal-300">The Growers</a>
+                <a href="contact.html" class="text-teal-300 hover:text-white border-b-2 border-teal-300">Comms</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content - Contact Form -->
+    <main class="flex-grow p-4 md:p-8 flex justify-center">
+        <div class="container mx-auto max-w-2xl bg-gray-900/80 p-8 rounded-xl border border-teal-700/50 shadow-neon">
+            <h2 class="text-5xl font-black text-teal-400 mb-8 text-center">CONTACT THE ORBITAL FRONT DESK</h2>
+            
+            <p class="text-lg text-gray-300 mb-6">
+                If you have questions regarding bulk orders, inter-sector shipping, or the temporary loss of gravity caused by consuming a Graviton-Plum, please use one of our approved channels below. Please note: we do not respond to simple radio waves.
+            </p>
+
+            <form action="#" class="space-y-4">
+                <div>
+                    <label for="name" class="block text-gray-300 mb-1">Sender Designation (Name)</label>
+                    <input type="text" id="name" name="name" class="w-full p-3 rounded bg-gray-700 border border-gray-600 focus:border-indigo-500 focus:ring-indigo-500" placeholder="Zorpian Trader Unit #531 or Earthling Name" required>
+                </div>
+                <div>
+                    <label for="email" class="block text-gray-300 mb-1">Primary Channel (Terran Email)</label>
+                    <input type="email" id="email" name="email" class="w-full p-3 rounded bg-gray-700 border border-gray-600 focus:border-indigo-500 focus:ring-indigo-500" placeholder="yourname@domain.com" required>
+                </div>
+                <div>
+                    <label for="subject" class="block text-gray-300 mb-1">Subject Matter (Transmission Topic)</label>
+                    <input type="text" id="subject" name="subject" class="w-full p-3 rounded bg-gray-700 border border-gray-600 focus:border-indigo-500 focus:ring-indigo-500" placeholder="Bulk Order Inquiry or Graviton Plum Emergency" required>
+                </div>
+                <div>
+                    <label for="message" class="block text-gray-300 mb-1">Message (Hyper-wave Text Broadcast)</label>
+                    <textarea id="message" name="message" rows="5" class="w-full p-3 rounded bg-gray-700 border border-gray-600 focus:border-indigo-500 focus:ring-indigo-500" placeholder="Type your cosmic message here..."></textarea>
+                </div>
+                <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-3 rounded-lg text-xl transition transform hover:scale-[1.01] shadow-xl shadow-indigo-500/50">
+                    SEND TRANSMISSION
+                </button>
+            </form>
+            
+            <div class="mt-8 text-center">
+                <p class="text-sm text-yellow-500 italic">Emergency Channel (For critical order issues only): The nearest time-portal. We do not provide coordinates.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900/50 p-4 text-center text-sm text-gray-500 border-t border-gray-700">
+        &copy; 3400 ATC Xylos Galactic Exchange - All rights reserved across known space.
+    </footer>
+
+</body>
+</html>

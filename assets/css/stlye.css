@@ -1,0 +1,50 @@
+/* --- ALIEN FARMERS MARKET STYLING --- */
+
+/* Import Inter Font and ensure it's the base font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    /* Dark background for the space/neon effect */
+    background-color: #0d1117;
+}
+
+/* Custom CSS for Neon Glow Effect */
+.shadow-neon {
+    box-shadow: 0 0 5px rgba(0, 255, 255, 0.5),
+                0 0 10px rgba(0, 200, 200, 0.4);
+}
+
+.shadow-neon:hover {
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.8),
+                0 0 20px rgba(0, 200, 200, 0.6);
+}
+
+/* Custom Range Slider Style (for Taste Test) */
+input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    border: 1px solid #10b981; /* teal-400 */
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background: #06b6d4; /* cyan-500 */
+    cursor: pointer;
+    box-shadow: 0 0 5px #06b6d4;
+    margin-top: -8px; /* Corrects vertical alignment */
+}
+
+input[type=range]::-moz-range-thumb {
+    border: 1px solid #10b981; /* teal-400 */
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background: #06b6d4; /* cyan-500 */
+    cursor: pointer;
+    box-shadow: 0 0 5px #06b6d4;
+}
+
+/* Standard Header for all pages */
+.header-bg {
+    background-color: #1a202c; /* dark gray */
+    border-bottom: 2px solid #083344; /* dark cyan */
+}
